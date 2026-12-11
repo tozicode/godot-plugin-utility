@@ -1,8 +1,8 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://8wsck2wbdyvv"]
 
-[ext_resource type="Script" path="res://addons/utility/ui/rect_gauge.gd" id="1_7euh1"]
+[ext_resource type="Script" uid="uid://cangv2qfobo5n" path="res://addons/utility/ui/rect_gauge.gd" id="1_7euh1"]
 
-[node name="RectGauge" type="ColorRect"]
+[node name="RectGauge" type="ColorRect" unique_id=1255590955]
 offset_right = 200.0
 offset_bottom = 10.0
 color = Color(0, 0, 0, 0.5019608)
@@ -11,7 +11,7 @@ value = 50.0
 color_front = Color(1, 0.38039216, 0.08627451, 1)
 color_delta = Color(1, 1, 1, 1)
 
-[node name="Delta" type="ColorRect" parent="."]
+[node name="Delta" type="ColorRect" parent="." unique_id=324459525]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 1.0
@@ -19,7 +19,7 @@ offset_right = 100.0
 offset_bottom = 9.0
 mouse_filter = 2
 
-[node name="Front" type="ColorRect" parent="."]
+[node name="Front" type="ColorRect" parent="." unique_id=960749626]
 layout_mode = 0
 offset_left = 1.0
 offset_top = 1.0
