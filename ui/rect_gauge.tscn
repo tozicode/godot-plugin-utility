@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://8wsck2wbdyvv"]
+[gd_scene format=3]
 
-[ext_resource type="Script" uid="uid://cangv2qfobo5n" path="res://addons/utility/ui/rect_gauge.gd" id="1_7euh1"]
+[ext_resource type="Script" path="res://addons/utility/ui/rect_gauge.gd" id="1_7euh1"]
 
 [node name="RectGauge" type="ColorRect" unique_id=1255590955]
 offset_right = 200.0
